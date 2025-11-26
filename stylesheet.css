@@ -1,0 +1,36 @@
+
+.controller.ds4.white {
+    background-image: url(https://imgur.com/iPRtuqt.png);
+}
+
+.ds4.white.disconnected {
+    background: url(ps4-assets/disconnected.svg);
+}
+
+.ds4.white .trigger {
+    background-image: url(https://imgur.com/EjZAcIb.png);
+}
+
+.ds4.white .bumper {
+    background-image: url(https://imgur.com/xvAfoOq.png);
+}
+
+.ds4.white .touchpad.pressed {
+    background-image: url(https://imgur.com/AWo9a29.png);
+}
+
+.ds4.white .back, .ds4 .start {
+    background-image: url(https://imgur.com/ozav36X.png);
+}
+
+.ds4.white .button {
+    background-image: url(https://imgur.com/cNcokrz.png);
+}
+
+.ds4.white .stick {
+    background-image: url(https://imgur.com/SbLkJ81.png);
+}
+
+.ds4.white .face {
+    background-image: url(https://imgur.com/p7JGd1K.png);
+}
